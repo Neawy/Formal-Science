@@ -1,1 +1,15 @@
-I will solve calculus here
+- Rules of differentiation
+- Trigonometric functions and their derivatives
+- Inverse trigonometric functions and their derivatives
+- Logarithmic function and its derivative
+- Exponential function and its derivative
+- Derivatives of Hyperbolic and inverse Hyperbolic functions
+- Parametric function and its derivative
+- Implicit function and its derivative
+- L’Hôpital’s rule (The limit of a function)
+- Maclaurin’s expansions
+- Partial differentiation
+- Curve sketching
+- Physical application (velocity and acceleration)
+-Conic sections (Parabola – Ellipse – Hyperbola)
+- Software application
