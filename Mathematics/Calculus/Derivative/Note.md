@@ -13,3 +13,4 @@
 - Physical application (velocity and acceleration)
 -Conic sections (Parabola – Ellipse – Hyperbola)
 - Software application
+<img width="700" height="500" alt="calc1 png" src="https://github.com/user-attachments/assets/5d5c1b69-f991-4d90-a3db-408115364596" />
